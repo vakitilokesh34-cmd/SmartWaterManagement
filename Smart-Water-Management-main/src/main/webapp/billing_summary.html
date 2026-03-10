@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Billing Summary - Smart Water Monitor</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <nav>
+        <div class="brand">Smart Water Monitor</div>
+        <ul>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="usage_logs.html">Usage Logs</a></li>
+            <li><a href="billing_summary.html" class="active">Billing</a></li>
+            <li><a href="login.html">Logout</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <h2>Billing History</h2>
+
+        <div class="dashboard-grid mb-4" style="margin-bottom: 2rem;">
+            <div class="card accent-success">
+                <h3>Total Paid (YTD)</h3>
+                <div class="value">$350.00</div>
+            </div>
+            <div class="card accent-primary">
+                <h3>Last Payment</h3>
+                <div class="value">$30.00</div>
+                <p>On 2023-09-05</p>
+            </div>
+            <div class="card accent-warning">
+                <h3>Outstanding Balance</h3>
+                <div class="value">$37.50</div>
+                <span class="status-badge status-warning">Payment Due</span>
+            </div>
+        </div>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Bill ID</th>
+                        <th>Period</th>
+                        <th>Total Consumption</th>
+                        <th>Rate ($/Unit)</th>
+                        <th>Amount Due</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>#1023</td>
+                        <td>2023-10-01 to 2023-10-31</td>
+                        <td>15.00 L</td>
+                        <td>$2.50</td>
+                        <td><strong>$37.50</strong></td>
+                        <td><span class="status-badge status-warning">Pending</span></td>
+                        <td><button class="btn" style="padding: 0.5rem 1rem; font-size: 0.875rem;">Pay Now</button></td>
+                    </tr>
+                    <tr>
+                        <td>#1022</td>
+                        <td>2023-09-01 to 2023-09-30</td>
+                        <td>12.00 L</td>
+                        <td>$2.50</td>
+                        <td><strong>$30.00</strong></td>
+                        <td><span class="status-badge status-safe">Paid</span></td>
+                        <td><button class="btn"
+                                style="padding: 0.5rem 1rem; font-size: 0.875rem; background-color: var(--secondary-color); box-shadow: none;"
+                                disabled>Receipt</button></td>
+                    </tr>
+                    <tr>
+                        <td>#1021</td>
+                        <td>2023-08-01 to 2023-08-31</td>
+                        <td>14.00 L</td>
+                        <td>$2.50</td>
+                        <td><strong>$35.00</strong></td>
+                        <td><span class="status-badge status-safe">Paid</span></td>
+                        <td><button class="btn"
+                                style="padding: 0.5rem 1rem; font-size: 0.875rem; background-color: var(--secondary-color); box-shadow: none;"
+                                disabled>Receipt</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+
+</html>

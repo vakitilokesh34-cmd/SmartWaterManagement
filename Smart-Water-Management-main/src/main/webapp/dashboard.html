@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Smart Water Monitor</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <nav>
+        <div class="brand">Smart Water Monitor</div>
+        <ul>
+            <li><a href="dashboard.html" class="active">Dashboard</a></li>
+            <li><a href="usage_logs.html">Usage Logs</a></li>
+            <li><a href="billing_summary.html">Billing</a></li>
+            <li><a href="login.html">Logout</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+            <h2>Dashboard</h2>
+
+            <!-- Simulation Control Panel -->
+            <div class="card"
+                style="padding: 0.5rem 1rem; margin:0; display: flex; gap: 1rem; align-items: center; border-left: 4px solid var(--warning-color);">
+                <h3 style="margin:0;">Simulation:</h3>
+                <span id="simulationStatus" class="status-badge status-warning">Stopped</span>
+                <button id="btnStart" class="btn" style="padding: 0.25rem 0.75rem; font-size: 0.8rem;">Start</button>
+                <button id="btnStop" class="btn"
+                    style="padding: 0.25rem 0.75rem; font-size: 0.8rem; background-color: var(--danger-color);"
+                    disabled>Stop</button>
+            </div>
+        </div>
+
+        <p class="mb-4">Welcome back, John Doe (Apt 101)</p>
+
+        <!-- Overview Cards -->
+        <div class="dashboard-grid">
+            <div class="card accent-primary">
+                <h3>Current Usage (Today)</h3>
+                <div class="value" id="todayUsage">...</div>
+                <span class="status-badge status-safe">Normal</span>
+            </div>
+            <div class="card accent-primary">
+                <h3>Weekly Usage</h3>
+                <div class="value" id="weeklyUsage">...</div>
+                <p>Last 7 Days</p>
+            </div>
+            <div class="card accent-success">
+                <h3>Projected Bill</h3>
+                <div class="value" id="projectedBill">...</div>
+                <p>For current month</p>
+            </div>
+            <div class="card accent-danger">
+                <h3>Alerts</h3>
+                <div class="value" id="alertCount">...</div>
+                <div style="margin-top: 5px;">
+                    <span class="status-badge status-danger">Action Required</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Recent Activity / Alerts Preview -->
+        <h3 class="mt-4" style="margin-top: 2rem;">Recent Alerts</h3>
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Alert Type</th>
+                        <th>Message</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2023-10-18 14:30</td>
+                        <td><span class="status-badge status-danger">Leak</span></td>
+                        <td>Continuous low flow detected at main intake.</td>
+                        <td>New</td>
+                    </tr>
+                    <tr>
+                        <td>2023-10-10 09:15</td>
+                        <td><span class="status-badge status-warning">High Usage</span></td>
+                        <td>Unusual spike in consumption.</td>
+                        <td>Resolved</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- Link Simulation Script -->
+    <script src="js/simulation.js"></script>
+</body>
+
+</html>
